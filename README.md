@@ -18,6 +18,12 @@ The clues are fair. A living customer has at most one odd detail, and the others
 
 ![Choosing what to check: clothes, shadow, money, feet or a chat](docs/check.jpg)
 
+## Story
+
+The story lasts five nights and has three endings. After that you can keep the stall open for as many nights as you like.
+
+On a keyboard, the number keys 1 to 6 pick an option and B opens your grandfather's notebook.
+
 All artwork and sound are made in code.
 
 **Built with** JavaScript, Three.js, SVG and Web Audio

@@ -18,6 +18,12 @@ Petunjuknya adil. Pelanggan yang hidup paling banyak punya satu kejanggalan, sed
 
 ![Memilih yang diperiksa: baju, bayangan, uang, kaki, atau mengobrol](docs/check.jpg)
 
+## Cerita
+
+Ceritanya berlangsung lima malam dan punya tiga akhir. Setelah itu warung bisa terus dijaga tanpa batas malam.
+
+Di papan ketik, angka 1 sampai 6 untuk memilih dan B untuk membuka Buku Mbah.
+
 Semua gambar dan suara dibuat lewat kode.
 
 **Dibuat dengan** JavaScript, Three.js, SVG, dan Web Audio
